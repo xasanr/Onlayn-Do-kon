@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Onlayn Do‘kon</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1 id="title">Onlayn Do'kon</h1>
+    <nav>
+      <ul>
+        <li><a href="#" id="home-link">Bosh sahifa</a></li>
+        <li><a href="#" id="products-link">Mahsulotlar</a></li>
+        <li><a href="#" id="cart-link">Savat</a></li>
+        <li><a href="#" id="contact-link">Aloqa</a></li>
+      </ul>
+    </nav>
+    <select id="language-select">
+      <option value="uz">UZ</option>
+      <option value="ru">RU</option>
+      <option value="en">EN</option>
+      <option value="fr">FR</option>
+      <option value="de">DE</option>
+      <option value="es">ES</option>
+      <option value="it">IT</option>
+    </select>
+  </header>
+
+  <main>
+    <section id="products" class="grid"></section>
+
+    <section id="cart">
+      <h2 id="cart-title">Savat</h2>
+      <ul id="cart-items"></ul>
+      <p id="total-text">Jami: <span id="total">0</span> so'm</p>
+      <select id="payment-method">
+        <option value="cash">Naqd</option>
+        <option value="click">Click</option>
+        <option value="payme">Payme</option>
+        <option value="card">Bank kartasi</option>
+      </select>
+      <select id="delivery-method">
+        <option value="courier">Kuryer</option>
+        <option value="post">Pochta</option>
+        <option value="pickup">Pickup</option>
+      </select>
+      <button id="checkout">To'lov qilish</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Onlayn Do'kon</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
